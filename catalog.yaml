@@ -1,0 +1,38 @@
+# The robots of this package, for the Robot Description Setup Assistant. The format is explained in
+# https://github.com/sshaizkhan/robot-description-setup-assistant/blob/master/docs/catalog.md
+#
+# Payload, reach, weight and repeatability are data sheet figures, for the most part looked up in
+# https://robodk.com/library. The reach was compared with the URDF. Unknown values are left out.
+catalog_version: 1
+brands:
+  abb:
+    name: ABB
+    website: https://new.abb.com/products/robotics
+    repository: https://github.com/sshaizkhan/abb_robot_descriptions
+    parts:
+      crb_15000: {name: ABB CRB 15000-5/0.95 GoFa, axes: 6, payload_kg: 5, reach_mm: 950, weight_kg: 27, repeatability_mm: 0.05, collaborative: true}
+      crb_15000_gofa_12: {name: ABB CRB 15000-12/1.27 GoFa, axes: 6, payload_kg: 12, reach_mm: 1370, weight_kg: 48, repeatability_mm: 0.02, collaborative: true}
+      irb_1200_5_0_9: {name: ABB IRB 1200-5/0.9, axes: 6, payload_kg: 5, reach_mm: 901, weight_kg: 52, repeatability_mm: 0.02}
+      irb_1200_7_0_7: {name: ABB IRB 1200-7/0.7, axes: 6, payload_kg: 7, reach_mm: 703, weight_kg: 54, repeatability_mm: 0.02}
+      irb_120_3_0_6: {name: ABB IRB 120-3/0.6, axes: 6, payload_kg: 3, reach_mm: 580, weight_kg: 25, repeatability_mm: 0.01}
+      irb_120t_3_0_6: {name: ABB IRB 120T-3/0.6, axes: 6, payload_kg: 3, reach_mm: 580}
+      irb_1600_10_1_45: {name: ABB IRB 1600-10/1.45, axes: 6, payload_kg: 10, reach_mm: 1450, weight_kg: 250, repeatability_mm: 0.05}
+      irb_1600_6_1_2: {name: ABB IRB 1600-6/1.2, axes: 6, payload_kg: 6, reach_mm: 1200, weight_kg: 250, repeatability_mm: 0.05}
+      irb_1600_8_1_45: {name: ABB IRB 1600-8/1.45, axes: 6, payload_kg: 8.5, reach_mm: 1450, weight_kg: 250, repeatability_mm: 0.05}
+      irb_2400_12_1_55: {name: ABB IRB 2400-12/1.55, axes: 6, payload_kg: 12, reach_mm: 1550}
+      irb_2600_12_1_65: {name: ABB IRB 2600-12/1.65, axes: 6, payload_kg: 12, reach_mm: 1650, weight_kg: 272, repeatability_mm: 0.04}
+      irb_2600_12_1_85: {name: ABB IRB 2600-12/1.85, axes: 6, payload_kg: 12, reach_mm: 1850, weight_kg: 284, repeatability_mm: 0.04}
+      irb_4400_l30_2_43: {name: ABB IRB 4400/L30-2.43, axes: 6, payload_kg: 30, reach_mm: 2430}
+      irb_4600_20_2_50: {name: ABB IRB 4600-20/2.50, axes: 6, payload_kg: 20, reach_mm: 2500, weight_kg: 412, repeatability_mm: 0.05}
+      irb_4600_40_2_55: {name: ABB IRB 4600-40/2.55, axes: 6, payload_kg: 40, reach_mm: 2550, weight_kg: 435, repeatability_mm: 0.06}
+      irb_4600_60_2_05: {name: ABB IRB 4600-60/2.05, axes: 6, payload_kg: 60, reach_mm: 2050, weight_kg: 425, repeatability_mm: 0.06}
+      irb_52_7_1_2: {name: ABB IRB 52-7/1.2, axes: 6, payload_kg: 7, reach_mm: 1200}
+      irb_52_7_1_45: {name: ABB IRB 52-7/1.45, axes: 6, payload_kg: 7, reach_mm: 1450}
+      irb_5400: {name: ABB IRB 5400, axes: 6, payload_kg: 25}
+      irb_6600_225_2_55: {name: ABB IRB 6600-225/2.55, axes: 6, payload_kg: 225, reach_mm: 2550, weight_kg: 1700, repeatability_mm: 0.1}
+      irb_6640_185_2_8: {name: ABB IRB 6640-185/2.8, axes: 6, payload_kg: 185, reach_mm: 2800, weight_kg: 1320, repeatability_mm: 0.05}
+      irb_6650s_125_3_5: {name: ABB IRB 6650S-125/3.5, axes: 6, payload_kg: 125, reach_mm: 3500, weight_kg: 2250, repeatability_mm: 0.14}
+      irb_6650s_90_3_9: {name: ABB IRB 6650S-90/3.9, axes: 6, payload_kg: 90, reach_mm: 3900, weight_kg: 2275, repeatability_mm: 0.14}
+      irb_6700_200_2_60: {name: ABB IRB 6700-200/2.60, axes: 6, payload_kg: 200, reach_mm: 2600, weight_kg: 1280, repeatability_mm: 0.05}
+      irb_6700_235_2_65: {name: ABB IRB 6700-235/2.65, axes: 6, payload_kg: 235, reach_mm: 2650, weight_kg: 1280, repeatability_mm: 0.05}
+      irb_7600_150_3_5: {name: ABB IRB 7600-150/3.5, axes: 6, payload_kg: 150, reach_mm: 3500, weight_kg: 2450, repeatability_mm: 0.19}
