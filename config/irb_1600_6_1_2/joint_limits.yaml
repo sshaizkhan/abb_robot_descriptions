@@ -1,0 +1,38 @@
+# From abb_irb1600_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.141593
+    max_position: 3.141593
+    has_velocity_limits: true
+    max_velocity: 2.6180
+  joint_2:
+    has_position_limits: true
+    min_position: -1.099500
+    max_position: 1.919800
+    has_velocity_limits: true
+    max_velocity: 2.7925
+  joint_3:
+    has_position_limits: true
+    min_position: -4.101500
+    max_position: 0.959900
+    has_velocity_limits: true
+    max_velocity: 2.9670
+  joint_4:
+    has_position_limits: true
+    min_position: -3.490600
+    max_position: 3.490600
+    has_velocity_limits: true
+    max_velocity: 5.5850
+  joint_5:
+    has_position_limits: true
+    min_position: -2.007100
+    max_position: 2.007100
+    has_velocity_limits: true
+    max_velocity: 6.9813
+  joint_6:
+    has_position_limits: true
+    min_position: -6.981300
+    max_position: 6.981300
+    has_velocity_limits: true
+    max_velocity: 7.8540
